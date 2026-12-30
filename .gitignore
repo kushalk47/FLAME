@@ -1,0 +1,10 @@
+/target
+/runs
+/data
+!/data/splits
+!/data/rustc-ui-errors/e433_supplement.jsonl
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+/ops/
